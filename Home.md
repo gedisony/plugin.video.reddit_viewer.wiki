@@ -7,7 +7,7 @@ First, go here to allow the add-on. Note that it is asking for read and subreddi
 https://www.reddit.com/api/v1/authorize?client_id=hXEx62LGqxLj8w&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits
 
 ![click allow to let reddit_viewer use your account](http://imgur.com/SzmxMu8.png)
-If you agree to this request, click on 'allow'
+If you agree to this request, click on 'Allow'
 
 You will be redirected to a website on your computer that most likely doesn't exist.
 ![error](http://imgur.com/NUGurA2.png)
