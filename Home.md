@@ -12,11 +12,17 @@ If you agree to this request, click on 'allow'
 You will be redirected to a website on your computer that most likely doesn't exist.
 ![error](http://imgur.com/NUGurA2.png)
 
-Copy the hilighted code. 
+Copy the hilighted code into your kodi settings. 
 ![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
-click on 'OK' to save the setting first.
+If you don't have a keyboard handy, An android app called Kore allows you to 'Send text to media center'. Email yourself a copy of the code and copy/paste this code into the 'Send text to media center' in Kore. 
 
-then open the settings again and click on 
+
+**Click on 'OK' to save the setting first. **
+
+Then open the settings again and click on 
 [Click here to get Refresh Token with valid code]
 
+If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires filed filled up. 
+
+**Click on 'OK' again to save the setting. **
