@@ -1,6 +1,6 @@
 Welcome to the plugin.video.reddit_viewer wiki!
 
-Starting version 2.7.6, you can [authenticate](https://github.com/reddit/reddit/wiki/oauth2) your copy of reddit_viewer to your reddit account. Basically you can setup your copy of the add-on to browse private subreddits that your reddit account has access to. 
+Starting version 2.7.6, you can [authorize](https://github.com/reddit/reddit/wiki/oauth2) your copy of reddit_viewer to your reddit account. Basically you can setup your copy of the add-on to browse private subreddits that your reddit account has access to. 
 
 First, go here to allow the add-on. Note that it is asking for read and subreddit permissions.
 
