@@ -1,8 +1,8 @@
 Welcome to the plugin.video.reddit_viewer wiki!
 
-How to authorize reddit_viewer (2.7.6 onwards) on reddit
+Starting version 2.7.6, you can authenticate your copy of reddit_viewer to your reddit account. Basically you can setup your copy of the add-on to browse private subreddits that your reddit account has access to.
 
-first, go here:
+First, go here to allow the add-on. Note that it is asking for read and subreddit permissions.
 
 https://www.reddit.com/api/v1/authorize?client_id=hXEx62LGqxLj8w&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits
 
