@@ -8,13 +8,13 @@ https://www.reddit.com/api/v1/authorize?client_id=hXEx62LGqxLj8w&response_type=c
 
 hit 'allow'
 
-![click allow to let reddit_viewer use your account](http://imgur.com/SzmxMu8)
+![click allow to let reddit_viewer use your account](http://imgur.com/SzmxMu8.png)
 
 you will be redirected to a website that doesn't exist.
-![error](http://imgur.com/NUGurA2)
+![error](http://imgur.com/NUGurA2.png)
 
 copy the code that reddit sent
-![copy the code into kodi](http://imgur.com/dhZa6qf)
+![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
 click on 'OK' to save the setting first.
 
