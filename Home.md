@@ -22,6 +22,7 @@ _If you don't have a keyboard handy, An android app called Kore allows you to 'S
 
 Open the settings again and click on 
 [Click here to get Refresh Token with valid code]
+
 The add-on will connect to reddit to get the actual codes needed to access your account. 
 
 If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires filed filled up. 
