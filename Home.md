@@ -15,16 +15,15 @@ You will be redirected to a website on your computer that most likely doesn't ex
 Copy the hilighted code into your kodi settings. 
 ![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
-If you don't have a keyboard handy, An android app called Kore allows you to 'Send text to media center'. Email yourself a copy of the code and copy/paste this code into the 'Send text to media center' in Kore. 
+_If you don't have a keyboard handy, An android app called Kore allows you to 'Send text to media center'. Email yourself a copy of the code and copy/paste this code into the 'Send text to media center' in Kore. _
 
+**Click on 'OK' to save the setting first.**
 
-**Click on 'OK' to save the setting first. **
-
-Then open the settings again and click on 
+Open the settings again and click on 
 [Click here to get Refresh Token with valid code]
 
 If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires filed filled up. 
 
-**Click on 'OK' again to save the setting. **
+**Click on 'OK' again to save the setting.**
 
 The add-on can now access subreddits that your reddit account can.
