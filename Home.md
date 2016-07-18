@@ -26,3 +26,5 @@ Then open the settings again and click on
 If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires filed filled up. 
 
 **Click on 'OK' again to save the setting. **
+
+The add-on can now access subreddits that your reddit account can.
