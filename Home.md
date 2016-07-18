@@ -6,14 +6,13 @@ First, go here to allow the add-on. Note that it is asking for read and subreddi
 
 https://www.reddit.com/api/v1/authorize?client_id=hXEx62LGqxLj8w&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits
 
-hit 'allow'
-
 ![click allow to let reddit_viewer use your account](http://imgur.com/SzmxMu8.png)
+If you agree to this request, click on 'allow'
 
-you will be redirected to a website that doesn't exist.
+You will be redirected to a website on your computer that most likely doesn't exist.
 ![error](http://imgur.com/NUGurA2.png)
 
-copy the code that reddit sent
+Copy the hilighted code. 
 ![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
 click on 'OK' to save the setting first.
