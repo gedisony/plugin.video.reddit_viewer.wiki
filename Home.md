@@ -25,7 +25,7 @@ Open the settings again and click on
 
 The add-on will connect to reddit to get the actual codes needed to access your account. 
 
-If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires filed filled up. 
+If everything is successful, you will see the Refresh Token, Access Token, Scope and Expires field filled up. 
 
 **Click on 'OK' again to save the setting.**
 
