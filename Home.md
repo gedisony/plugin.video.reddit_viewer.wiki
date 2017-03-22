@@ -39,4 +39,4 @@ If you do not want the add-on to have this permission anymore, click on [Click h
 
 
 for script.reddit.reader:
-https://www.reddit.com/api/v1/authorize?client_id=ZEbDJ5DUrguDMA&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits
+https://www.reddit.com/api/v1/authorize?client_id=ZEbDJ5DUrguDMA&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits,history,save
