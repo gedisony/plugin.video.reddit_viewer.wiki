@@ -7,13 +7,13 @@ First, go here to allow the add-on. Note that this gives the addon read, subredd
 https://www.reddit.com/api/v1/authorize?client_id=hXEx62LGqxLj8w&response_type=code&state=RS&redirect_uri=http://localhost:8090/&duration=permanent&scope=read,mysubreddits,history,save
 
 ![click allow to let reddit_viewer use your account](http://imgur.com/SzmxMu8.png)
-The above image is just an example. Read the actual text presented by the link above.
+
 If you agree to this request, click on 'Allow'
 
 You will be redirected to a website on your computer that most likely doesn't exist.
 ![error](http://imgur.com/NUGurA2.png)
 
-Copy the hilighted code into your kodi settings. 
+Copy the hilighted code into your kodi settings. **Do not include the # or _ characters in the code**
 ![copy the code into kodi](http://imgur.com/dhZa6qf.png)
 
 _If you don't have a keyboard handy, An android app called Kore allows you to 'Send text to media center'. Email yourself a copy of the code and copy/paste this code into the 'Send text to media center' in Kore._
